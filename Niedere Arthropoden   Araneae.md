@@ -3,7 +3,8 @@
 ### In der excel-Tabelle vorhandene Spalten und ihre Zuordnung im Import Wizard (DWS Version 3.0.7.6):
 
 _Catalog Nr._  
--->  AccessionNumber (Specimen/Accession und Part 1, jeweils als decisive markiert)
+-->  Specimen/Accession/AccessionNumber (als decisive markiert)
+-->  Part 1/AccessionNumber (als decisive markiert)
 
 _Type status_  
 --> Identification 1.1/TypeStatus (mit Transformation: Translation: HT,PT wird zu Holotype, Paratype)
@@ -16,20 +17,25 @@ _Family_
 -->  Identification 1.1 (nicht decisive, als letzte Möglichkeit, wenn keine Artbestimmung vorliegt; mit Transformation: Filter: Import, if content in column 4 (Genus Name) = "blank"; aufpassen dass es blank ist und nicht ein Leerzeichen in die Abfrage eingesetzt wird) 
 
 _Genus Name_
+
 --> Identification 1.1/TaxonomicName (als decisive markiert; mit Post.: Leerzeichen)
 
 _Species Name_
+
 --> Identification 1.1/TaxonomicName (addiert, nicht decisive, mit Post.: Leerzeichen)
 
 _Author_
+
 --> Identification 1.1/TaxonomicName (addiert, nicht decisive, mit Post.: Leerzeichen)
 
 _Date descr._
+
 --> Identification 1.1/TaxonomicName (addiert, nicht decisive, ohne Pre/Post) 
 
 _Species revision_  --> wird nicht importiert
  
 _Determined by_
+
 --> Identification 1.1/Responsible/ResponsibleName (als decisive markiert)
 
 _Date det._
