@@ -2,34 +2,44 @@
 
 ### In der excel-Tabelle vorhandene Spalten und ihre Zuordnung im Import Wizard (DWS Version 3.0.7.6):
 
-Catalog Nr.  
+_Catalog Nr._  
 -->  AccessionNumber (Specimen/Accession und Part 1, jeweils als decisive markiert)
-Type status  
+
+_Type status_  
 --> Identification 1.1/TypeStatus (mit Transformation: Translation: HT,PT wird zu Holotype, Paratype)
-Reservierung  
+
+_Reservierung_  
 --> Specimen/DataWitholdingReason und Specimen/Notes/InternalNotes, jeweils nicht als decisive markiert
-Family  
+
+_Family  _
 -->  Organism 1/Family Cache (nicht decisive)  
 -->  Identification 1.1 (nicht decisive, als letzte Möglichkeit, wenn keine Artbestimmung vorliegt; mit Transformation: Filter: Import, if content in column 4 (Genus Name) = "blank"; aufpassen dass es blank ist und nicht ein Leerzeichen in die Abfrage eingesetzt wird) 
-Genus Name  
+
+_Genus Name  _
 --> Identification 1.1/TaxonomicName (als decisive markiert; mit Post.: Leerzeichen)
-Species Name  
+
+_Species Name  _
 --> Identification 1.1/TaxonomicName (addiert, nicht decisive, mit Post.: Leerzeichen)
-Author  
+
+_Author  _
 --> Identification 1.1/TaxonomicName (addiert, nicht decisive, mit Post.: Leerzeichen)
-Date descr.  
+
+_Date descr.  _
 --> Identification 1.1/TaxonomicName (addiert, nicht decisive, ohne Pre/Post) 
-_Species revision 
-Determined by  
+
+_Species revision  --> wird nicht importiert
+ 
+_Determined by  _
 --> Identification 1.1/Responsible/ResponsibleName (als decisive markiert)
-Date det.  
+_Date det.  _
 --> Identification 1.1/Date/IdentificationDateSupplement (nicht als decisive markiert)
-Country  
+_Country  _
 --> Event/CountryCache ((als decisive markiert)
-Admin.  
+_Admin.  _
 --> Event/LocalityDescription (als decisive markiert, mit Post.: ,Leerzeichen)
-Locality  
+_Locality  _
 --> Event/LocalityDescription (addiert, ohne Pre/Post)
+
 Lat und Long  
 --> werden nicht importiert (alte Koordinaten, die in verschiedenen Formaten vorliegen, zum Import wurden die Spalten "Lat_dec" bzw. "Long_dec" eingefügt und über ein Script in Google refine in das WGS84-Format transformiert, bei Anwendung des Skriptes darauf achten, dass der Spaltenname exakt geschrieben ist)
 Lat_dec  
