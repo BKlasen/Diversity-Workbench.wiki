@@ -16,38 +16,33 @@ _Family_
 -->  Organism 1/Family Cache (nicht decisive)  
 -->  Identification 1.1 (nicht decisive, als letzte Möglichkeit, wenn keine Artbestimmung vorliegt; mit Transformation: Filter: Import, if content in column 4 (Genus Name) = "blank"; aufpassen dass es blank ist und nicht ein Leerzeichen in die Abfrage eingesetzt wird) 
 
-_Genus Name_
-
+_Genus Name_  
 --> Identification 1.1/TaxonomicName (als decisive markiert; mit Post.: Leerzeichen)
 
-_Species Name_
-
+_Species Name_  
 --> Identification 1.1/TaxonomicName (addiert, nicht decisive, mit Post.: Leerzeichen)
 
-_Author_
-
+_Author_  
 --> Identification 1.1/TaxonomicName (addiert, nicht decisive, mit Post.: Leerzeichen)
 
-_Date descr._
-
+_Date descr._  
 --> Identification 1.1/TaxonomicName (addiert, nicht decisive, ohne Pre/Post) 
 
 _Species revision_  --> wird nicht importiert
  
-_Determined by_
-
+_Determined by_  
 --> Identification 1.1/Responsible/ResponsibleName (als decisive markiert)
 
-_Date det._
+_Date det._  
 --> Identification 1.1/Date/IdentificationDateSupplement (nicht als decisive markiert)
 
-_Country_
+_Country_  
 --> Event/CountryCache ((als decisive markiert)
 
-_Admin._
+_Admin._  
 --> Event/LocalityDescription (als decisive markiert, mit Post.: ,Leerzeichen)
 
-_Locality_
+_Locality_  
 --> Event/LocalityDescription (addiert, ohne Pre/Post)
 
 _Lat und Long_  
