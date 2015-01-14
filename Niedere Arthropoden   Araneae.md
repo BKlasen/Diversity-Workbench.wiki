@@ -81,17 +81,17 @@ _Collector_
 _Collectors_  
 --> Agent 1, Agent 2 und Agent 3 (jeweils als decisive markiert, mit Transformation: Schere, Position 1 (bzw. 2 und 3), Splitter / (Schrägstrich), Seq. nach rechts)
 
-_m_  
+_m (male)_  
 --> Organism 1/LifeStage (addiert, nicht decisive, kein Pre/Post, mit Transformation: Filter: import fixed value "adult", if content in column 27(also m) ungleich "blank" AND if content in column 28 (also f) gleich "blank" AND if content in column 27 ungleich "0")  
 --> Organism 1/Gender (nicht decisive, ohne Pre/Post) für die Anzahl an männlichen Tieren  
 --> Organism 1/Gender (addiert, nicht decisive, Pre.: Leerzeichen, Transformation: Filter: Import fixed value "male", if content in column 27 ungleich "blank" AND if content in column 27 ungleich "0"
 
-_f_  
+_f (female)_  
 --> Organism 1/LifeStage (addiert, nicht decisive, ohne Pre/Post, mit Transformation: Filter: Import fixed value "adult", if content in column 28 (also f) ungleich "blank" AND if content in column 28 ungleich "0"  
 -->  Organism 1/Gender (addiert, nicht decisive, Pre.: Leerzeichen), für die Anzahl an weiblichen Tieren  
 --> Organism 1/Gender (addiert, nicht decisive, Pre.: Leerzeichen, mit Transformation: Filter: Import fixed value "female", if content in column 28 (also f) ungleich "blank" AND if content in column 28 ungleich "0"
 
-_j_  
+_j (juvenil)_  
 -->  Organism 1/Lifestage (nicht decisive, Post.: Leerzeichen, mit Transformation: Filter: Import fixed value "juvenil", if content in column 29 (also j) ungleich "blank" AND if content in column 29 ungleich "0"
 
 _Anzahl_  
