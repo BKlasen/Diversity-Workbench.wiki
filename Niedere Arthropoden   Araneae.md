@@ -10,7 +10,7 @@ _Type status_
 --> Identification 1.1/TypeStatus (mit Transformation: Translation: HT, PT wird zu Holotype bzw. Paratype)  
 
 _Reservierung_  
---> Specimen/DataWitholdingReason  (nicht decisive)
+--> Specimen/DataWitholdingReason  (nicht decisive)  
 --> Specimen/Notes/InternalNotes (nicht decisive)
 
 _Family_  
