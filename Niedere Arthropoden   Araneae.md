@@ -10,7 +10,8 @@ _Type status_
 --> Identification 1.1/TypeStatus (mit Transformation: Translation: HT,PT wird zu Holotype, Paratype)
 
 _Reservierung_  
---> Specimen/DataWitholdingReason und Specimen/Notes/InternalNotes, jeweils nicht als decisive markiert
+--> Specimen/DataWitholdingReason  (nicht decisive)
+--> Specimen/Notes/InternalNotes (nicht decisive)
 
 _Family_  
 -->  Organism 1/Family Cache (nicht decisive)  
@@ -28,7 +29,8 @@ _Author_
 _Date descr._  
 --> Identification 1.1/TaxonomicName (addiert, nicht decisive, ohne Pre/Post) 
 
-_Species revision_  --> wird nicht importiert
+_Species revision_  
+--> wird nicht importiert
  
 _Determined by_  
 --> Identification 1.1/Responsible/ResponsibleName (als decisive markiert)
@@ -67,11 +69,12 @@ _Altitude m_
 --> Altitude (mNN)/Alt.from (als decisive markiert, mit Transformation: Schere, Position 1, Splitter - (Bindestrich), Seq. nach rechts)
 --> Altitude (mNN)/Alt.to (nicht decisive, mit Transformation: Schere, Position 2, Splitter - (Bindestrich), Seq. nach rechts) 
 
-_Coll_Year_  --> wird nicht importiert
+_Coll_Year_  --> wird nicht importiert  
+
 _Coll_date_  
 --> Event/Date and time/CollectionDateSupplement (nicht decisive)
 
-_Collector- --> wird nicht importiert
+_Collector_ --> wird nicht importiert  
 
 _Collectors_  
 --> Agent 1, Agent 2 und Agent 3 (jeweils als decisive markiert, mit Transformation: Schere, Position 1 (bzw. 2 und 3), Splitter / (Schrägstrich), Seq. nach rechts)
