@@ -66,15 +66,17 @@ _Ecology_
 --> Event/Notes (nicht decisive)
 
 _Altitude m_  
---> Altitude (mNN)/Alt.from (als decisive markiert, mit Transformation: Schere, Position 1, Splitter - (Bindestrich), Seq. nach rechts)
+--> Altitude (mNN)/Alt.from (als decisive markiert, mit Transformation: Schere, Position 1, Splitter - (Bindestrich), Seq. nach rechts)  
 --> Altitude (mNN)/Alt.to (nicht decisive, mit Transformation: Schere, Position 2, Splitter - (Bindestrich), Seq. nach rechts) 
 
-_Coll_Year_  --> wird nicht importiert  
+_Coll_Year_  
+--> wird nicht importiert  
 
 _Coll_date_  
 --> Event/Date and time/CollectionDateSupplement (nicht decisive)
 
-_Collector_ --> wird nicht importiert  
+_Collector_  
+--> wird nicht importiert  
 
 _Collectors_  
 --> Agent 1, Agent 2 und Agent 3 (jeweils als decisive markiert, mit Transformation: Schere, Position 1 (bzw. 2 und 3), Splitter / (Schrägstrich), Seq. nach rechts)
@@ -98,4 +100,5 @@ _Anzahl_
 _Notes_  
 -->  Specimen/Notes/OriginalNotes (nicht decisive, ohne Pre/Post)
 
-_Gender_   --> wird nicht importiert 
+_Gender_   
+--> wird nicht importiert 
