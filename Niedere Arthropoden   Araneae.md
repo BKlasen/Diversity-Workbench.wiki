@@ -11,39 +11,45 @@ _Type status_
 _Reservierung_  
 --> Specimen/DataWitholdingReason und Specimen/Notes/InternalNotes, jeweils nicht als decisive markiert
 
-_Family  _
+_Family_  
 -->  Organism 1/Family Cache (nicht decisive)  
 -->  Identification 1.1 (nicht decisive, als letzte Möglichkeit, wenn keine Artbestimmung vorliegt; mit Transformation: Filter: Import, if content in column 4 (Genus Name) = "blank"; aufpassen dass es blank ist und nicht ein Leerzeichen in die Abfrage eingesetzt wird) 
 
-_Genus Name  _
+_Genus Name_
 --> Identification 1.1/TaxonomicName (als decisive markiert; mit Post.: Leerzeichen)
 
-_Species Name  _
+_Species Name_
 --> Identification 1.1/TaxonomicName (addiert, nicht decisive, mit Post.: Leerzeichen)
 
-_Author  _
+_Author_
 --> Identification 1.1/TaxonomicName (addiert, nicht decisive, mit Post.: Leerzeichen)
 
-_Date descr.  _
+_Date descr._
 --> Identification 1.1/TaxonomicName (addiert, nicht decisive, ohne Pre/Post) 
 
-_Species revision  --> wird nicht importiert
+_Species revision_  --> wird nicht importiert
  
-_Determined by  _
+_Determined by_
 --> Identification 1.1/Responsible/ResponsibleName (als decisive markiert)
-_Date det.  _
+
+_Date det._
 --> Identification 1.1/Date/IdentificationDateSupplement (nicht als decisive markiert)
-_Country  _
+
+_Country_
 --> Event/CountryCache ((als decisive markiert)
-_Admin.  _
+
+_Admin._
 --> Event/LocalityDescription (als decisive markiert, mit Post.: ,Leerzeichen)
-_Locality  _
+
+_Locality_
 --> Event/LocalityDescription (addiert, ohne Pre/Post)
 
-Lat und Long  
+_Lat und Long_  
 --> werden nicht importiert (alte Koordinaten, die in verschiedenen Formaten vorliegen, zum Import wurden die Spalten "Lat_dec" bzw. "Long_dec" eingefügt und über ein Script in Google refine in das WGS84-Format transformiert, bei Anwendung des Skriptes darauf achten, dass der Spaltenname exakt geschrieben ist)
-Lat_dec  
+
+_Lat_dec_  
 --> Coordinates WGS84/Lat.(NS) (als decisive markiert)
+
 Long_dec  
 --> Coordinates WGS84/Long.(EW) (als decisive markiert) 
 coord_uncertainty_flag  
