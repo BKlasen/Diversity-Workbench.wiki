@@ -1,2 +1,3 @@
 Stand: 14.01.2015
-es fehlen Erläuterungen zu: Scorpiones, Pantapoden, Herpetologie, Lautlabor, Coleoptera
+es fehlen noch Scripte und Erläuterungen zu: Scorpiones, Pantpoda, Herpetologie, Lautlabor, Coleoptera
+sowie das Skript für die Koordinaten, Hinweise für Google refine
