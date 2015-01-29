@@ -4,7 +4,7 @@
 
 * [Niedere Arthropoda - Araneae](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Araneae)
 
-* [Herpetologie - Digitales Eingangsbuch]
+* [Herpetologie - Digitales Eingangsbuch] (https://github.com/BKlasen/Diversity-Workbench/wiki/Herpetologie-----Importschema-zum-Digitalen-Eingangsbuch)
 
 
 
