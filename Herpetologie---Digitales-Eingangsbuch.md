@@ -47,10 +47,21 @@ _Admin1_
 _Locality_  
 -->  Event/LocalityDescription (als decisive markiert, für Vergleich mit Schlüssel markiert)  
 
+_Lat WGS84_  
+--> Coordinates WGS84/Lat.(NS) (nicht decisive, für Vergleich mit Schlüssel markiert)  
+
+_Long WGS84_
+--> Coordinates WGS84/Long.(EW) (als decisive markiert, für Vergleich mit Schlüssel markiert)  
+
+_Alt (mNN)_
+--> Altitude (mNN)/Alt.from (als decisive markiert, für Vergleich mit Schlüssel markiert; Filter: Splitter: Position1, Splitter ist Semikolon)  
+--> Altitude (mNN)/Alt.to (nicht decisive, für Vergleich mit Schlüssel markiert; Filter: Splitter: Position2, Splitter ist Semikolon)  
 
 
 
 
 
-zusätzliche Einstellungen:
-unter "Merging" ist Event, Corrdinates WGS84, Named area und Altitude auf Merge eingestellt
+
+
+zusätzliche Einstellungen:  
+unter "Merging" ist Event, Corrdinates WGS84, Named area und Altitude auf Merge eingestellt --> es wird nur ein Fundort angelegt, wenn alle Daten gleich sind (dann wird bei Änderungen in einem Datensatz, aber auch alle anderen Datensätze mit diesem Fundort dieser geändert)
