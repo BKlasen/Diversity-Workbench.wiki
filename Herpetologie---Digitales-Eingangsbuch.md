@@ -90,4 +90,4 @@ zusätzlich ist bei "Agent 1/DataWithholdingReason/for all: nicht!" eingetragen 
 
 
 zusätzliche Einstellungen:  
-unter "Merging" ist Event, Corrdinates WGS84, Named area und Altitude auf Merge eingestellt --> es wird nur ein Fundort angelegt, wenn alle Daten gleich sind (dann wird bei Änderungen in einem Datensatz, aber auch alle anderen Datensätze mit diesem Fundort dieser geändert)
+unter "Merging" ist Event, Coordinates WGS84, Named area und Altitude auf Merge eingestellt --> es wird nur ein Fundort angelegt, wenn alle Daten gleich sind (dann wird bei Änderungen in einem Datensatz, aber auch alle anderen Datensätze mit diesem Fundort dieser geändert)
