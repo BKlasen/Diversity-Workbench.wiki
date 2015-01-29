@@ -1,4 +1,4 @@
-### Wiki zu DWS-Import am ZFMK
+### Wiki zu DWB-Import am ZFMK
 
 **Erklärungen zu den Importschema der verschiedenen Sektionen am ZFMK.**
 
