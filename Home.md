@@ -10,4 +10,4 @@
 
 
 
-* [Allgemeine Hinweise]
+* [Allgemeine Hinweise] (https://github.com/BKlasen/Diversity-Workbench/wiki/Allgemeine-Hinweise-zu-DWB-und-Google-refine)
