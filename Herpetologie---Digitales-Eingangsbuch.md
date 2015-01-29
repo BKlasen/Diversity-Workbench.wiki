@@ -54,8 +54,26 @@ _Long WGS84_
 --> Coordinates WGS84/Long.(EW) (als decisive markiert, für Vergleich mit Schlüssel markiert)  
 
 _Alt (mNN)_
---> Altitude (mNN)/Alt.from (als decisive markiert, für Vergleich mit Schlüssel markiert; Filter: Splitter: Position1, Splitter ist Semikolon)  
---> Altitude (mNN)/Alt.to (nicht decisive, für Vergleich mit Schlüssel markiert; Filter: Splitter: Position2, Splitter ist Semikolon)  
+--> Altitude (mNN)/Alt.from (als decisive markiert, für Vergleich mit Schlüssel markiert; Filter: Schere: Position1, Splitter ist Semikolon)  
+--> Altitude (mNN)/Alt.to (nicht decisive, für Vergleich mit Schlüssel markiert; Filter: Schere: Position2, Splitter ist Semikolon)  
+
+_Remarks_  
+--> Event/Notes (nicht decisive)  
+
+_Collected Y_  
+--> Event/Date and Time/CollectionYear (als decisive markiert, für Vergleich mit Schlüssel markiert)  
+
+_M_
+--> Event/Date and Time/CollectionMonth (nicht decisive, für Vergleich mit Schlüssel markiert)  
+
+_D_  
+--> Event/Date and Time/CollectionDay (nicht decisive, für Vergleich mit Schlüssel markiert)  
+
+_period_  
+--> Event/Date and Time/CollectionDateSupplement (nicht decisive, für Vergleich mit Schlüssel markiert)  
+
+ 
+
 
 
 
