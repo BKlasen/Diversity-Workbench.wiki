@@ -20,5 +20,37 @@ _Prep_
 _Species / Genus_  
 --> Identification 1.1/TaxonomicName (als decisive markiert)
 
+_Species_  
+--> Identification 1.1/TaxonomicName (addiert, nicht decisive)  
+
+_Subspecies_  
+--> Identification 1.1/TaxonomicName (addiert, nicht decisive)  
+
+_Quali._
+--> Identification 1.1/IdentificationQualifier (nicht decisive, Filter: Translation)  
+
+_Type_  
+--> Identification 1.1/TypeStatus (nicht decisive, Filter: Translation: HT -> Holotype, PT -> paratype)  
+
+_Sex_
+--> Organism 1/Gender (nicht decisive, Filter: Translation: f und w -> female, m -> male, juv -> juvenil)  
+
+_Age_
+--> Organism 1/LifeStage (nicht decisive, Filter: Translation: ad -> adult, immat -> immature, juv -> juvenil, larva -> larval, subad -> subadult)  
+
+_Locality Country_  
+--> Event/CountryCache (für Vergleich mit Schlüssel markiert)  
+
+_Admin1_  
+--> Named area (Diversity Gezetteer)/Location (als decisive markiert, für Vergleich mit Schlüssel markiert)  
+
+_Locality_  
+-->  Event/LocalityDescription (als decisive markiert, für Vergleich mit Schlüssel markiert)  
 
 
+
+
+
+
+zusätzliche Einstellungen:
+unter "Merging" ist Event, Corrdinates WGS84, Named area und Altitude auf Merge eingestellt
