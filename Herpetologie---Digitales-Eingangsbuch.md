@@ -72,6 +72,14 @@ _D_
 _period_  
 --> Event/Date and Time/CollectionDateSupplement (nicht decisive, für Vergleich mit Schlüssel markiert)  
 
+_Leg._
+-->  Agent 1/CollectorsName (als decisive markiert; Filter: Schere: Position 1, Splitter ist Semikolen)  
+zusätzlich ist bei "Agent 1/DataWithholdingReason/for all: nicht!" eingetragen (die Sammler sollen nicht veröffentlich werden)  
+--> bei Agent 2 bis 5 analoge Einstellungen zu Agent 1  
+
+
+
+
  
 
 
