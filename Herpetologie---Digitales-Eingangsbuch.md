@@ -104,5 +104,6 @@ _nicht mehr im Bestand_
 
 zusätzliche Einstellungen:  
 * Attachment: "Import as new data" eingestellt  
-* Merging: Event, Coordinates WGS84, Named area und Altitude auf Merge eingestellt --> es wird nur ein   Fundort angelegt, wenn alle Daten gleich sind (dann wird bei Änderungen in einem Datensatz, aber auch alle   anderen Datensätze mit diesem Fundort dieser geändert)  
-  alle anderen Eingaben stehen auf "Insert"  
+* Merging: Event, Coordinates WGS84, Named area und Altitude auf Merge eingestellt --> wenn alle Daten gleich sind, wird nur ein Fundort angelegt (ersichtlich an der EventID)   
+(Vorsicht: Bei der Änderung des Fundortes in einem Datensatz, wird dieser Fundort auch in allen anderen Datensätzen automatisch geändert.)  
+  alle anderen Eingaben (Specimen bis Agent) stehen auf "Insert"  
