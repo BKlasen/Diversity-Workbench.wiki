@@ -77,17 +77,32 @@ _Leg._
 zusätzlich ist bei "Agent 1/DataWithholdingReason/for all: nicht!" eingetragen (die Sammler sollen nicht veröffentlich werden)  
 --> bei Agent 2 bis 5 analoge Einstellungen zu Agent 1  
 
+_Fieldnr._  
+--> Event/CollectorsEventNumber (nicht decisive)  
 
+_Old collectionnr._  
+--> Specimen/Depositor/DepositorsAccessionNumber (nicht decisive)  
 
+_Iventory Y_  
+--> Specimen/Accession/AccessionYear  (nicht decisive)  
 
- 
+_M2_  
+--> Specimen/Accession/AccessionMonth  (nicht decisive)  
 
+_Dedit_  
+--> Specimen/Depositor/DepositorsName  (nicht decisive)  
 
+_General Remarks_  
+--> Specimen/Notes/OriginalNotes  (nicht decisive)  
 
+_last modified_  
+--> Specimen/Notes/AdditionalNotes  (nicht decisive)  
 
-
-
+_nicht mehr im Bestand_  
+--> Transaction 1.1/TransactionID/for all: Transfer_Herpetologie  (als decisive markiert)  
 
 
 zusätzliche Einstellungen:  
-unter "Merging" ist Event, Coordinates WGS84, Named area und Altitude auf Merge eingestellt --> es wird nur ein Fundort angelegt, wenn alle Daten gleich sind (dann wird bei Änderungen in einem Datensatz, aber auch alle anderen Datensätze mit diesem Fundort dieser geändert)
+* Attachment: "Import as new data" eingestellt  
+* Merging: Event, Coordinates WGS84, Named area und Altitude auf Merge eingestellt --> es wird nur ein   Fundort angelegt, wenn alle Daten gleich sind (dann wird bei Änderungen in einem Datensatz, aber auch alle   anderen Datensätze mit diesem Fundort dieser geändert)  
+  alle anderen Eingaben stehen auf "Insert"  
