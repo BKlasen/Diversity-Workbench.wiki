@@ -1,13 +1,17 @@
 ### Wiki zum DWB-Import am ZFMK
 
-**Erklärungen zu den Importschema der verschiedenen Sektionen am ZFMK.**
-
-* [Niedere Arthropoda - Araneae](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Araneae)
-
-* [Herpetologie - Digitales Eingangsbuch] (https://github.com/BKlasen/Diversity-Workbench/wiki/Herpetologie-----Importschema-zum-Digitalen-Eingangsbuch)
-
-
-
+**Erklärungen zu den Importschema der verschiedenen Sektionen am ZFMK.**  
 
 
 * [Allgemeine Hinweise] (https://github.com/BKlasen/Diversity-Workbench/wiki/Allgemeine-Hinweise-zu-DWB-und-Google-refine)
+
+
+* [Herpetologie - Digitales Eingangsbuch] (https://github.com/BKlasen/Diversity-Workbench/wiki/Herpetologie-----Importschema-zum-Digitalen-Eingangsbuch)
+
+* [Niedere Arthropoda - Araneae](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Araneae)  
+
+* [Niedere Arthropoda - Pantopoda](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Pantopoda)
+
+
+
+
