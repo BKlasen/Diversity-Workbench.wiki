@@ -109,7 +109,7 @@ weitere Einstellungen:
  -  Attachment: als "Import as new data" markiert
  -  Merging: alles auf "Insert"
  -  Project 1: ProjectID: "For all: Araneae" (als decisive markiert)
- -  Part 1: MaterialCategory: "For all: preserved specimen" (nicht decisive)
+ -  Part 1: MaterialCategory: "For all: preserved specimen" (als decisive markiert)
  -  Part 1/Storage/CollectionID: "For all: Section Arthropoda / Sektion Niedere Arthropoda" (als decisive markiert)
  -  Organism 1/Taxonomic Group: "For all: arthropod" (als decisive markiert)
  -  Organism 1/Hierarchy, name/LastIdentificationCache: "For all: 1" (nicht decisive)
