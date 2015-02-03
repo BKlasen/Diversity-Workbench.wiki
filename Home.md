@@ -12,6 +12,8 @@
 
 * [Niedere Arthropoda - Pantopoda](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Pantopoda)
 
+* [Niedere Arthropoda - Scorpiones](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Scorpiones)
+
 
 
 
