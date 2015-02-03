@@ -57,8 +57,16 @@ _Collectors_
 --> Agent 1 und Agent 2 (jeweils als decisive markiert, mit Transformation: Schere, Position 1 (bzw. 2), Splitter / (Schrägstrich), Seq. nach rechts)
 
 _Notes_  
--->  Specimen/Notes/OriginalNotes (nicht decisive, ohne Pre/Post)
+-->  Specimen/Notes/OriginalNotes (nicht decisive)
 
 _Sex_   
 -->  Organism 1/Gender (nicht decisive)  
 
+weitere Einstellungen:  
+* Attachment:  als "Import as new data" markiert  
+* Merging:  alles auf "Insert"  
+* Project 1: ProjectID: "For all: Scorpiones" (als decisive markiert)  
+* Part 1: MaterialCategory: "For all: preserved specimen" (nicht decisive)  
+* Part 1/Storage/CollectionID: "For all: Section Arthropoda / Sektion Niedere Arthropoda" (nicht decisive)    
+* Organism 1/Taxonomic Group: "For all: arthropod" (als decisive markiert)  
+* Organism 1/Hierarchy, name/LastIdentificationCache: "For all: 1" (nicht decisive)  
