@@ -25,7 +25,7 @@ _Country_
 _Locality_  
 --> Event/LocalityDescription (als decisive markiert)
 
-_Lat und Long_  
+_Lat. und Long._  
 --> werden nicht importiert (alte Koordinaten, die in verschiedenen Formaten vorliegen, zum Import wurden die Spalten "Lat_dec." bzw. "Long_dec" eingefügt und über ein Script in Google refine in das WGS84-Format transformiert, bei Anwendung des Skriptes darauf achten, dass der Spaltenname exakt geschrieben ist, Punkte!!!)
 
 _Lat_dec._  
@@ -34,13 +34,13 @@ _Lat_dec._
 _Long_dec_  
 --> Coordinates WGS84/Long.(EW) (als decisive markiert)
 
-_coord_uncertainty_flag__  
---> Coordinates WGS84/LocationAccuracy (nicht decisive)
-
 _Ecology_  
 --> Event/Notes (nicht decisive)
 
 _Altitude_  
+--> wird nicht importiert (Höhenangaben vor Bereinigung)  
+
+_Altitude (m)_  
 --> Altitude (mNN)/Alt.from (als decisive markiert, mit Transformation: Schere, Position 1, Splitter - (Bindestrich), Seq. nach rechts)  
 --> Altitude (mNN)/Alt.to (nicht decisive, mit Transformation: Schere, Position 2, Splitter - (Bindestrich), Seq. nach rechts)  
 
