@@ -12,7 +12,10 @@
 
 * [Niedere Arthropoda - Pantopoda](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Pantopoda)
 
-* [Niedere Arthropoda - Scorpiones](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Scorpiones)
+* [Niedere Arthropoda - Scorpiones](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Scorpiones)  
+
+
+* [Skript zum Ändern der Koordinaten in Google refine](https://github.com/BKlasen/Diversity-Workbench/wiki/Skript-zur-%C3%84nderung-der-Koordinaten-in-Google-refine)
 
 
 
