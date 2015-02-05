@@ -1,3 +1,3 @@
-Stand: 04.02.2015
-es fehlen noch Scripte und Erläuterungen zu: Teil Herpetologie, Lautlabor, Coleoptera
-sowie das Skript für die Koordinaten, Hinweise für Google refine
+Stand: 05.02.2015
+es fehlen noch Erläuterungen zu: Teil Herpetologie, Lautlabor, Coleoptera
+sowie Hinweise für Google refine
