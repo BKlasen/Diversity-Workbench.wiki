@@ -12,7 +12,7 @@ _Anwendung des Skriptes in google refine:_
 ### _Das Skript:_
 
 
-> long_lat = "Lat"
+> long_lat  = "Lat"
 
 > v = cells[long_lat]["value"].replace('~','').replace(',','.').strip()
 
