@@ -1,0 +1,18 @@
+## Import Lautlabor  
+
+Bei der Digitalisierung der Bänder werden die Daten in zwei Excel-Tabellen aufgenommen:  
+- Register audio files takes.xlsx    (allg. Daten zu den Bändern, der Aufnahmesituation und-ort, des technischen Equipments, etc.)  
+- Register audio files individuals.xlsx (spezielle Daten zu einzelnen Individuen)  
+
+### In der excel-Tabelle (Register audio files takes.xlsx) vorhandene Spalten und ihre Zuordnung im Import Wizard (DWB Version 3.0.7.7)  
+
+_tape no._ (laufende Nummer des Tapes, dreistellig)    
+--> Specimen/Accession/AccessionNumber (als decisive markiert, mit Pre.: SLA (für Soundlabor) + Leerzeichen  
+--> Part 1/AccessionNumber (als decisive markiert, mit Pre.: SLA + Leerzeichen)  
+
+_take no._ (Nr. des Takes auf dem Tape, dreistellig)  
+--> --> Specimen/Accession/AccessionNumber (addiert, mit Pre.: Leerzeichen)  
+--> Part 1/AccessionNumber (addiert, mit Pre.: Leerzeichen)  
+
+_prior tape identification_  
+--> 
