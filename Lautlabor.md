@@ -92,11 +92,52 @@ _file name_
 --> Part 1/Storage/StorageLocation (nicht decisive)  
          
 
-
-
 _format_  
 --> Method 1/Parameter1.13/ **ParameterValue** (nicht decisive)  
 -->       _zusätzlich_: Method 1/Parameter 1.13/ **ParameterID**: For all "Sound data (Gathering): fileformat"  (als decisive markiert)  
+
+
+_sampling rate_  
+--> Method 1/Parameter1.14/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.14/ **ParameterID**: For all "Sound data (Gathering): Samplingrate"  (als decisive markiert)  
+
+_bitrate_  
+--> Method 1/Parameter1.15/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.15/ **ParameterID**: For all "Sound data (Gathering): Bitrate"  (als decisive markiert)  
+
+
+_recording locality - Country_  
+--> Event/CountryCache (als decisive markiert)  
+
+
+_recording locality City/Locality_  
+--> Event/LocalityDescription (nicht decisive)  
+
+
+_recording date_  
+--> Event/Date and Time/CollectionDateSupplement  (nicht decisive)  
+
+
+_timeOfDay_  
+--> Method 1/Parameter1.16/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.16/ **ParameterID**: For all "Sound data (Gathering): timeOfDay"  (als decisive markiert)  
+
+
+_weather during take_  
+--> Method 1/Parameter1.17/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.17/ **ParameterID**: For all "Sound data (Gathering): Weather"  (als decisive markiert)  
+
+
+_background noise_  
+--> Method 1/Parameter1.18/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.18/ **ParameterID**: For all "Sound data (Gathering): Background noise"  (als decisive markiert)  
+
+
+_recorded in-/outdoors_  
+--> Method 1/Parameter1.19/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.19/ **ParameterID**: For all "Sound data (Gathering): fileformat"  (als decisive markiert)  
+
+
 
 
 
