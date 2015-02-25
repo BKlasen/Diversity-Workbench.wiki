@@ -49,4 +49,63 @@ _microphone type_
 -->       _zusätzlich_: Method 1/Parameter 1.5/ **ParameterID**: For all "Sound data (Gathering): Microphone Type"  (als decisive markiert)  
 
 
+_recordist_  
+--> Agent 1/CollectorsName (als decisive markiert)  
+
+
+_analog/digital_  
+--> Method 1/Parameter1.6/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.6/ **ParameterID**: For all "Sound data (Gathering): analog/digital"  (als decisive markiert)  
+
+
+_original rec speed_  
+--> Method 1/Parameter1.7/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.7/ **ParameterID**: For all "Sound data (Gathering): Speed"  (als decisive markiert)  
+
+
+_rec orig/copy/n-te copy_  
+--> Method 1/Parameter1.8/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1./ **ParameterID**: For all "Sound data (Gathering): Origin"  (als decisive markiert)  
+
+
+_input level set manual/auto_  
+--> Method 1/Parameter1.9/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.9/ **ParameterID**: For all "Sound data (Gathering): Input level set"  (als decisive markiert)  
+
+
+_input level in take constant/changed_  
+--> Method 1/Parameter1.10/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.10/ **ParameterID**: For all "Sound data (Gathering): input level constant"  (als decisive markiert)  
+
+
+_orig rec mono/stereo_  
+--> Method 1/Parameter1.11/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.11/ **ParameterID**: For all "Sound data (Gathering): Channel"  (als decisive markiert)  
+
+
+_tracks recorded_  
+--> Method 1/Parameter1.12/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.12/ **ParameterID**: For all "Sound data (Gathering): Tracks"  (als decisive markiert)  
+
+
+_file name_  
+--> Part 1/Storage/StorageLocation (nicht decisive)  
+         
+
+
+
+
+
+--> Method 1/Parameter1.3/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.3/ **ParameterID**: For all "Sound data (Gathering): Tape Type"  (als decisive markiert)  
+
+
+
+
+
+
+_zusätzlich:_  
+
+
+Part 1/Storage/CollectionID: "For all: ZFMK"  (nicht decisive)
 
