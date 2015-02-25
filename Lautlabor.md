@@ -18,12 +18,13 @@ _take no._ (Nr. des Takes auf dem Band, dreistellig)
 
 
 
-take start [min:sec:msec]  
+_prior tape identification_  
+--> 
+
+
+_take start [min:sec:msec]_  
 --> Part 1/Notes (nicht decisive, mit Pre.: take start: + Leerzeichen)  
 
 
-take stop [min:sec:msec]  
+_take stop [min:sec:msec]_  
 --> Part 1/Notes (nicht decisive, mit Pre.: take stop: + Leerzeichen)  
-
-_prior tape identification_  
---> 
