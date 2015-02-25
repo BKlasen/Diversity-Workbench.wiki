@@ -23,8 +23,8 @@ _prior tape identification_
 
 
 _take start [min:sec:msec]_  
---> Method 1/Parameter1.1/ _ParameterValue_ (nicht decisive)  
--->       zusätzlich: Parameter 1.1/ _ParameterID_: For all "Sound data (Gathering): take start"  
+--> Method 1/Parameter1.1/ **ParameterValue** (nicht decisive)  
+-->       zusätzlich: Parameter 1.1/ **ParameterID**: For all "Sound data (Gathering): take start"  
 --> Part 1/Notes (nicht decisive, mit Pre.: take start: + Leerzeichen)  
 
 
