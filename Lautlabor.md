@@ -94,10 +94,12 @@ _file name_
 
 
 
+_format_  
+--> Method 1/Parameter1.13/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.13/ **ParameterID**: For all "Sound data (Gathering): fileformat"  (als decisive markiert)  
 
 
---> Method 1/Parameter1.3/ **ParameterValue** (nicht decisive)  
--->       _zusätzlich_: Method 1/Parameter 1.3/ **ParameterID**: For all "Sound data (Gathering): Tape Type"  (als decisive markiert)  
+
 
 
 
