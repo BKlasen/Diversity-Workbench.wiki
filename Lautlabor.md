@@ -11,11 +11,11 @@ _tape no._ (laufende Nummer des Bandes, dreistellig)
 --> Part 1/AccessionNumber (als decisive markiert, mit Pre.: SLA + Leerzeichen)  
 --> Part 1/Notes (nicht decisive, mit Pre.: "ZFMK audio file no.:"  + Leerzeichen)  
 
+
 _take no._ (Nr. des Takes auf dem Band, dreistellig)  
 --> Specimen/Accession/AccessionNumber (addiert, mit Pre.: Leerzeichen + / + Leerzeichen)  
 --> Part 1/AccessionNumber (addiert, mit Pre.: Leerzeichen + / + Leerzeichen)  
 --> Part 1/Notes (nicht decisive, mit Pre.: "take no.:" + Leerzeichen)  
-
 
 
 _prior tape identification_  
@@ -24,9 +24,18 @@ _prior tape identification_
 
 _take start [min:sec:msec]_  
 --> Method 1/Parameter1.1/ **ParameterValue** (nicht decisive)  
--->       zusätzlich: Parameter 1.1/ **ParameterID**: For all "Sound data (Gathering): take start"  
+-->       _zusätzlich_: Parameter 1.1/ **ParameterID**: For all "Sound data (Gathering): take start" (als decisive markiert)   
 --> Part 1/Notes (nicht decisive, mit Pre.: take start: + Leerzeichen)  
 
 
-_take stop [min:sec:msec]_  
+_take end [min:sec:msec]_  
+--> Method 1/Parameter1.2/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Parameter 1.2/ **ParameterID**: For all "Sound data (Gathering): take stop" (als decisive markiert)  
 --> Part 1/Notes (nicht decisive, mit Pre.: take stop: + Leerzeichen)  
+
+
+_tape type_  
+--> Method 1/Parameter1.3/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Parameter 1.3/ **ParameterID**: For all "Sound data (Gathering): Tape Type"  (als decisive markiert)  
+
+
