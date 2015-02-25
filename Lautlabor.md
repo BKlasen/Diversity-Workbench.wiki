@@ -19,10 +19,12 @@ _take no._ (Nr. des Takes auf dem Band, dreistellig)
 
 
 _prior tape identification_  
---> 
+--> Specimen/Depositor/DepositorsAccessionNumber (als decisive markiert)  
 
 
 _take start [min:sec:msec]_  
+--> Method 1/Parameter1.1/ParameterValue (nicht decisive)
+      zusätzlich: Parameter 1.1/ _ParameterID_: For all "Sound data (Gathering): take start"
 --> Part 1/Notes (nicht decisive, mit Pre.: take start: + Leerzeichen)  
 
 
