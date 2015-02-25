@@ -135,7 +135,42 @@ _background noise_
 
 _recorded in-/outdoors_  
 --> Method 1/Parameter1.19/ **ParameterValue** (nicht decisive)  
--->       _zusätzlich_: Method 1/Parameter 1.19/ **ParameterID**: For all "Sound data (Gathering): fileformat"  (als decisive markiert)  
+-->       _zusätzlich_: Method 1/Parameter 1.19/ **ParameterID**: For all "Sound data (Gathering): Recording framework conditions"  (als decisive markiert)  
+
+
+_comments_  
+--> Specimen/Notes/OriginalNotes (nicht decisive)  
+
+
+_License_  
+
+
+_Copyright_  
+
+
+_Owner_  
+
+
+_Creator_   
+
+
+_Hardware_   
+
+
+_Software_  
+
+
+_Software Samplingrate_  
+
+
+_Software Bitrate_  
+
+
+_Personen Name gesperrt ?_  
+
+
+_Datensatz gesperrt_  
+
 
 
 
