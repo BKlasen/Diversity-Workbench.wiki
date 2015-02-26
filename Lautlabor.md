@@ -143,33 +143,51 @@ _comments_
 
 
 _License_  
+--> Method 1/Parameter1.20/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.20/ **ParameterID**: For all "Sound data (Gathering): License"  (als decisive markiert)  
 
 
 _Copyright_  
+--> Method 1/Parameter1.21/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.21/ **ParameterID**: For all "Sound data (Gathering): Copyright"  (als decisive markiert)  
 
 
 _Owner_  
+--> Method 1/Parameter1.22/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.22/ **ParameterID**: For all "Sound data (Gathering): Owner"  (als decisive markiert)  
 
 
 _Creator_   
+--> Method 1/Parameter1.23/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.23/ **ParameterID**: For all "Sound data (Gathering): Creator"  (als decisive markiert)  
 
 
 _Hardware_   
+--> Method 1/Parameter1.24/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.24/ **ParameterID**: For all "Sound data (Gathering): Hardware"  (als decisive markiert)  
 
 
 _Software_  
+--> Method 1/Parameter1.25/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.25/ **ParameterID**: For all "Sound data (Gathering): Software"  (als decisive markiert)  
 
 
 _Software Samplingrate_  
+--> Method 1/Parameter1.26/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.26/ **ParameterID**: For all "Sound data (Gathering): Software Samplingrate"  (als decisive markiert)  
 
 
 _Software Bitrate_  
+--> Method 1/Parameter1.27/ **ParameterValue** (nicht decisive)  
+-->       _zusätzlich_: Method 1/Parameter 1.27/ **ParameterID**: For all "Sound data (Gathering): Software Bitrate"  (als decisive markiert)  
 
 
 _Personen Name gesperrt ?_  
+--> Agent 1/DataWithholdingReason (nicht decisive)  
 
 
 _Datensatz gesperrt_  
+--> Specimen/DataWithholdingReason (nicht decisive)
 
 
 
