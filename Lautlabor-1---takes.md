@@ -129,7 +129,7 @@ _weather during take_
 
 
 _background noise_  
---> Method 1/Parameter1.18/ **ParameterValue** (nicht decisive)  
+--> Method 1/Parameter1.18/ **ParameterValue** (nicht decisive; mit Transformation: Translation 0 -> no, 1 -> low, 2 -> medium, 3 -> high)  
 -->       _zusätzlich_: Method 1/Parameter 1.18/ **ParameterID**: For all "Sound data (Gathering): Background noise"  (als decisive markiert)  
 
 
