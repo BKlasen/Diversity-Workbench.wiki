@@ -193,10 +193,17 @@ _Datensatz gesperrt_
 
 
 
-_zusätzlich:_  
+_weitere Einstellungen:_  
+
+weitere Einstellungen:
+
+-  Attachment: als "Import as new data" markiert  
+-  Merging: alles auf "Insert"  
+-  Project 1: ProjectID: "For all: Amibio oder ZFMK-Test" (als decisive markiert)  
+-  Part 1: MaterialCategory: "For all: sound" (als decisive markiert)  
+-  Part 1/Storage/CollectionID: "For all: ZFMK" (als decisive markiert)  
 
 
-* Project 1/ProjectID: For all"Amibio oder ZFMK-Test" (als decisive markiert)  
-* Part 1/Storage/CollectionID: "For all: ZFMK"  (nicht decisive)  
+
 
 
