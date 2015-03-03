@@ -17,6 +17,7 @@ _take no._ (Nr. des Takes auf dem Band, dreistellig)
 --> Part 1/AccessionNumber (addiert, mit Pre.: -)  
 --> Part 1/Notes (nicht decisive, mit Pre.: "take no.:" + Leerzeichen, mit Post: Leerzeichen + ; + Leerzeichen)  
 
+          Format für AccessionNumber: SLA-001-003  (SLA-tape no.-take no.)
 
 _prior tape identification_  
 --> Specimen/Depositor/DepositorsAccessionNumber (als decisive markiert)  
