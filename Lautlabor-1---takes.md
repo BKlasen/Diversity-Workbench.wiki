@@ -1,4 +1,4 @@
-## Import Lautlabor  
+## Import Lautlabor  - Teil 1 - takes
 
 Bei der Digitalisierung der Bänder werden die Daten in zwei Excel-Tabellen aufgenommen:  
 - "Register audio files takes.xlsx"    (allg. Daten zu den Bändern, der Aufnahmesituation und-ort, des technischen Equipments, etc.)  
