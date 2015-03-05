@@ -8,7 +8,9 @@
 
 * [Herpetologie - Digitales Eingangsbuch] (https://github.com/BKlasen/Diversity-Workbench/wiki/Herpetologie-----Importschema-zum-Digitalen-Eingangsbuch)
 
-* [Lautlabor - Teil 1 - Takes](https://github.com/BKlasen/Diversity-Workbench/wiki/Lautlabor-1---takes)
+* [Lautlabor - Teil 1 - Takes](https://github.com/BKlasen/Diversity-Workbench/wiki/Lautlabor-----1----Takes)
+
+* [Lautlabor - Teil 2 - Individuals]()
 
 * [Niedere Arthropoda - Araneae](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Araneae)  
 
