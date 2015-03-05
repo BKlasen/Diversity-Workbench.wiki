@@ -3,6 +3,8 @@
 ### In der excel-Tabelle (Register audio files individuals.xlsx) vorhandene Spalten und ihre Zuordnung im Import Wizard (DWB Version 3.0.7.7)  
 
 
+_lfd. Nr._  
+--> 
 
 _tape no._ (laufende Nummer des Bandes, dreistellig)    
 --> Specimen/Accession/AccessionNumber (als decisive markiert, mit Pre.: SLA- (für Soundlabor))  
