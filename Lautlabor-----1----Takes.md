@@ -6,18 +6,19 @@ Bei der Digitalisierung der Bänder werden die Daten in zwei Excel-Tabellen aufg
 
 ### In der excel-Tabelle (Register audio files takes.xlsx) vorhandene Spalten und ihre Zuordnung im Import Wizard (DWB Version 3.0.7.7)  
 
+_lfd Nr._  
+--> Specimen/AccessionNumber (als decisive markiert)  
+--> Part 1/AccessionNumber (nicht decisive)  
+--> Part 1/Notes (nicht decisive; mit Pre.: "ZFMK audio file no.:" + Leerzeichen; mit Post.: Leerzeichen + ; + Leerzeichen)  
+
+
 _tape no._ (laufende Nummer des Bandes, dreistellig)    
---> Specimen/Accession/AccessionNumber (als decisive markiert, mit Pre.: SLA- (für Soundlabor))  
---> Part 1/AccessionNumber (als decisive markiert, mit Pre.: SLA-)  
---> Part 1/Notes (nicht decisive, mit Pre.: "ZFMK audio file no.:" + Leerzeichen; mit Post: Leerzeichen + ; + Leerzeichen)  
+--> Part 1/Notes (addiert, nicht decisive, mit Pre.: "tape no.:" + Leerzeichen; mit Post: Leerzeichen + ; + Leerzeichen)  
 
 
-_take no._ (Nr. des Takes auf dem Band, dreistellig)  
---> Specimen/Accession/AccessionNumber (addiert, mit Pre.: -)  
---> Part 1/AccessionNumber (addiert, mit Pre.: -)  
---> Part 1/Notes (nicht decisive, mit Pre.: "take no.:" + Leerzeichen, mit Post: Leerzeichen + ; + Leerzeichen)  
+_take no._ (Nummer des Takes auf dem Band, dreistellig, wird auf jedem Band neu gezählt)  
+--> Part 1/Notes (addiert, nicht decisive, mit Pre.: "take no.:" + Leerzeichen, mit Post: Leerzeichen + ; + Leerzeichen)  
 
-          Format für AccessionNumber: SLA-001-003  (SLA- tape no. - take no.)
 
 _prior tape identification_  
 --> Specimen/Depositor/DepositorsAccessionNumber (als decisive markiert)  
@@ -26,13 +27,13 @@ _prior tape identification_
 _take start [min:sec:msec]_  
 --> Method 1/Parameter1.1/ **ParameterValue** (nicht decisive)  
 -->       _zusätzlich_: Method 1/Parameter 1.1/ **ParameterID**: For all "Sound data (Gathering): take start" (als decisive markiert)   
---> Part 1/Notes (nicht decisive, mit Pre.: take start: + Leerzeichen, mit Post: Leerzeichen + ; + Leerzeichen)  
+--> Part 1/Notes (addiert; nicht decisive, mit Pre.: "take start:" + Leerzeichen, mit Post: Leerzeichen + ; + Leerzeichen)  
 
 
 _take end [min:sec:msec]_  
 --> Method 1/Parameter1.2/ **ParameterValue** (nicht decisive)  
 -->       _zusätzlich_: Method 1/Parameter 1.2/ **ParameterID**: For all "Sound data (Gathering): take stop" (als decisive markiert)  
---> Part 1/Notes (nicht decisive, mit Pre.: take stop: + Leerzeichen)  
+--> Part 1/Notes (addiert; nicht decisive, mit Pre.: "take end:" + Leerzeichen)  
 
 
 _tape type_  
@@ -197,7 +198,8 @@ _**weitere Einstellungen:**_
 
 -  Attachment: als "Import as new data" markiert  
 -  Merging: alles auf "Insert"  
--  Project 1: ProjectID: "For all: Amibio oder ZFMK-Test" (als decisive markiert)  
+-  Method 1/MethodID: "For all: Sound data (Gathering)" (als decisive markiert, wichtig: richtige Methode auswählen, sonst gibt es Foreign Key-Fehler)
+-  Project 1: ProjectID: "For all: Amibio oder ZFMK-Test" (als decisive markiert, wichtig: es muss mit der zweiten Datei übereinstimmen)  
 -  Part 1: MaterialCategory: "For all: sound" (als decisive markiert)  
 -  Part 1/Storage/CollectionID: "For all: ZFMK" (als decisive markiert)  
 
