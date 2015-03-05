@@ -10,7 +10,7 @@
 
 * [Lautlabor - Teil 1 - Takes](https://github.com/BKlasen/Diversity-Workbench/wiki/Lautlabor-----1----Takes)
 
-* [Lautlabor - Teil 2 - Individuals]()
+* [Lautlabor - Teil 2 - Individuals](https://github.com/BKlasen/Diversity-Workbench/wiki/Lautlabor--2--Individuals)
 
 * [Niedere Arthropoda - Araneae](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Araneae)  
 
