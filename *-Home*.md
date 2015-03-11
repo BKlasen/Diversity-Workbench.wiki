@@ -12,11 +12,13 @@
 
 * [Lautlabor - Teil 2 - Individuals](https://github.com/BKlasen/Diversity-Workbench/wiki/Lautlabor--2--Individuals)
 
-* [Niedere Arthropoda - Araneae](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Araneae)  
+* [Niedere Arthropoden - Araneae](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Araneae)  
 
-* [Niedere Arthropoda - Pantopoda](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Pantopoda)
+* [Niedere Arthropoden - Pantopoda](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Pantopoda)
 
-* [Niedere Arthropoda - Scorpiones](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Scorpiones)  
+* [Niedere Arthropoden - Pseudoscorpiones](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Pseudoscorpiones)  
+
+* [Niedere Arthropoden - Scorpiones](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Scorpiones)  
 
 
 * [Skript zum Ändern der Koordinaten in Google refine](https://github.com/BKlasen/Diversity-Workbench/wiki/Skript-zur-%C3%84nderung-der-Koordinaten-in-Google-refine)
