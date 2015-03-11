@@ -75,30 +75,36 @@ _Altitude_
 --> Altitude (mNN)/Alt.to (nicht decisive, mit Transformation: Schere, Position 2, Splitter - (Bindestrich), Seq. nach rechts)  
 
 
-_**_Coll. Date_  NOCH NICHT FFERTIG**_
-_**--> Event/Date and time/CollectionDateSupplement (als decisive markiert)**_
+_Coll. Date_  
+--> Event/Date and time/CollectionDateSupplement (als decisive markiert)  
 
-_**Year**_
-_**--> wird nicht importiert**_
 
-Collector
---> wird nicht importiert
 
-Collectors
---> Agent 1 und Agent 2 (jeweils als decisive markiert, mit Transformation: Schere, Position 1 (bzw. 2), Splitter / (Schrägstrich), Seq. nach rechts)
+_Collector_  
+--> Agent 1, Agent 2 bzw. Agent 3/CollectorsName (jeweils als decisive markiert, mit Transformation: Schere, Position 1 (bzw. 2 und 3), Splitter "Komma", Seq. nach rechts)  
 
-Notes
---> Specimen/Notes/OriginalNotes (nicht decisive)
 
-Sex
---> Organism 1/Gender (nicht decisive)
+_Specimens_  
+--> Organism 1/NumberOfUnits (nicht decisive)  
 
-weitere Einstellungen:
 
-    Attachment: als "Import as new data" markiert
-    Merging: alles auf "Insert"
-    Project 1: ProjectID: "For all: Scorpiones" (als decisive markiert)
-    Part 1: MaterialCategory: "For all: preserved specimen" (nicht decisive)
-    Part 1/Storage/CollectionID: "For all: Section Arthropoda / Sektion Niedere Arthropoda" (nicht decisive)
-    Organism 1/Taxonomic Group: "For all: arthropod" (als decisive markiert)
-    Organism 1/Hierarchy, name/LastIdentificationCache: "For all: 1" (nicht decisive)
+_Gender_  
+--> Organism 1/Gender (nicht decisive)  
+
+
+_Notes_  
+--> Specimen/Notes/OriginalNotes (nicht decisive)  
+
+
+_weitere Einstellungen:_  
+
+-  Attachment: als "Import as new data" markiert  
+-  Merging: alles auf "Insert"  
+-  Project 1: ProjectID: "For all: Pseudoscorpiones" (als decisive markiert)  
+-  Part 1: MaterialCategory: "For all: preserved specimen" (nicht decisive)  
+-  Part 1/Storage/CollectionID: "For all: Section Arthropoda / Sektion Niedere Arthropoda" (nicht decisive)  
+-  Organism 1/Taxonomic Group: "For all: arthropod" (als decisive markiert)  
+-  Organism 1/Hierarchy, name/LastIdentificationCache: "For all: 1" (nicht decisive)
+-  Organism 1/Identification 1.1/IdentificationSequence: "For all: 1" (nicht decisive)  
+-  Organism 2/Hierarchy, name/LastIdentificationCache: "For all: 1" (nicht decisive)  
+-  Organism 2/Identification 2.1/IdentificationSequence: "For all: 1" (nicht decisive)  
