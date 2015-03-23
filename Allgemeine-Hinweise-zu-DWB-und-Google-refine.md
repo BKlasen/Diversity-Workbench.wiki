@@ -8,3 +8,4 @@ Hinweise und Anmerkungen zum Umgang und Schemaerstellung mit DWB und zum Umgang 
 
 - die AccessionNumber darf beim "attachen" weiterer Daten nicht aus mehreren Spalten zusammengesetzt sein und kein Prefix enthalten
 
+- es geht nicht so einfach, innerhalb des "events" etwas nachträglich zu aktualisieren (update). Ist als Sammlungsort nur ein Land angegeben, so ist dass für die Abfrage allein "not unique". Auch in Kombination mit LocalityDescription und Koordinaten ist keine eindeutige Abfrage zu erstellen. Dadurch musste, um die Original-Koordinaten als Note zu den WGS84-Koordinaten hinzuzufügen, die Datensätze komplett gelöscht und wieder in einem Rutsch importiert werden. 
