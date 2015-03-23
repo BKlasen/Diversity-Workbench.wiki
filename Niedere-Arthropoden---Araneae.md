@@ -47,20 +47,23 @@ _Admin._
 _Locality_  
 --> Event/LocalityDescription (addiert, ohne Pre/Post)
 
-_Lat und Long_  
---> werden nicht importiert (alte Koordinaten, die in verschiedenen Formaten vorliegen, zum Import wurden die Spalten "Lat_dec" bzw. "Long_dec" eingefügt und über ein Script in Google refine in das WGS84-Format transformiert, bei Anwendung des Skriptes darauf achten, dass der Spaltenname exakt geschrieben ist)
+_Lat_  
+--> Coordinates WGS84/LocationNotes (als drittes addiert, nicht decisive, mit Pre.: "Original Latitude: ", mit Transformation: Filter: Import content of column in file, if content in column 20 (coord_info) = blank)   
 
-_Lat_dec_  
+_Long_  
+--> Coordinates WGS84/LocationNotes (als zweites addiert, nicht decisive, mit Pre.: "Original Longitude: ", mit Post.: "Leerzeichen ; Leerzeichen", mit Transformation: Filter: Import content of column in file, if content in column 20 (coord_info) = blank)  
+
+_Lat_dec_ (durch ein Skript in Google refine konvertiert)    
 --> Coordinates WGS84/Lat.(NS) (als decisive markiert)
 
-_Long_dec_  
+_Long_dec_ (durch ein Skript in Google refine konvertiert)  
 --> Coordinates WGS84/Long.(EW) (als decisive markiert)
 
 _coord_uncertainty_flag__  
 --> Coordinates WGS84/LocationAccuracy (nicht decisive)
 
 _coord_info_  
---> Coordinate WGS84/LocationNotes (nicht decisive)
+--> Coordinates WGS84/LocationNotes (nicht decisive, mit Pre.: "Original Koordinaten: ")  
 
 _Ecology_  
 --> Event/Notes (nicht decisive)
