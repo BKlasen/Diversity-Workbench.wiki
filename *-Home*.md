@@ -12,7 +12,7 @@
 
 * [Lautlabor - Teil 2 - Individuals](https://github.com/BKlasen/Diversity-Workbench/wiki/Lautlabor--2--Individuals)
 
-* [Niedere Arthropoden - Acari](https://github.com/BKlasen/Diversity-Workbench/tree/master/Niedere%20Arthropoden%20-%20Acari)
+* [Niedere Arthropoden - Acari](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Acari)
 
 * [Niedere Arthropoden - Araneae](https://github.com/BKlasen/Diversity-Workbench/wiki/Niedere-Arthropoden---Araneae)  
 
