@@ -5,6 +5,7 @@
 
 * [Allgemeine Hinweise] (https://github.com/BKlasen/Diversity-Workbench/wiki/Allgemeine-Hinweise-zu-DWB-und-Google-refine)
 
+* [FREDIE und GBOL - BOLD Access Number attachen](https://github.com/BKlasen/Diversity-Workbench/wiki/FREDIE---GBOL---BOLD-Process-ID-und-Genbank-Accession-Nummer)  
 
 * [Herpetologie - Digitales Eingangsbuch] (https://github.com/BKlasen/Diversity-Workbench/wiki/Herpetologie-----Importschema-zum-Digitalen-Eingangsbuch)
 
